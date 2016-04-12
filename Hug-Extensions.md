@@ -5,6 +5,9 @@ As extension libraries are developed for hug they should be added here:
 ## Authentication Methods
 * [hug_authentication_ldap](https://github.com/timothycrosley/hug_authentication_ldap#hug_authentication_ldap) - LDAP based authentication support for hug.
 
+## Additional Formats
+* [hug_yaml](https://github.com/timothycrosley/hug_yaml#hug_yaml) - A hug extension that adds YAML output_format, input_format, and documentation support to hug.
+
 ## Exception Handlers
 * [hug_sentry](https://github.com/conceptsandtraining/hug_sentry) - Sentry exception handler. Built and maintained by hug core contributor Fabian Kochem (@vortec) via Concepts and Training GmbH.
 
